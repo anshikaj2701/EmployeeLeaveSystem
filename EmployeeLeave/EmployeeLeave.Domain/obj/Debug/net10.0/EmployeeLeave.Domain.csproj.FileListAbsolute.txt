@@ -1,0 +1,11 @@
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\bin\Debug\net10.0\EmployeeLeave.Domain.deps.json
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\bin\Debug\net10.0\EmployeeLeave.Domain.dll
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\bin\Debug\net10.0\EmployeeLeave.Domain.pdb
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\EmployeeLeave.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\EmployeeLeave.Domain.AssemblyInfoInputs.cache
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\EmployeeLeave.Domain.AssemblyInfo.cs
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\EmployeeLeave.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\EmployeeLeave.Domain.dll
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\refint\EmployeeLeave.Domain.dll
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\EmployeeLeave.Domain.pdb
+C:\Users\Anshika\source\repos\EmployeeLeave\EmployeeLeave.Domain\obj\Debug\net10.0\ref\EmployeeLeave.Domain.dll

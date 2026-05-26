@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>EmployeeLeave.API</name>
+    </assembly>
+    <members>
+        <member name="M:EmployeeLeave.API.Controllers.EmployeeController.GetAll">
+            <summary>
+            Get All Employees
+            </summary>
+            <remarks>
+            This API returns a list of All employees in the system.
+            </remarks>
+            <returns>List of employees</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.EmployeeController.GetById(System.Int32)">
+            <summary>
+            Get Employee by Id
+            </summary>
+            <remarks>
+            This API returns an employee based on Id.
+            </remarks>
+            <returns>Employee DTO</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.EmployeeController.Create(EmployeeLeave.Application.Features.Employees.Commands.CreateEmployee.CreateEmployeeCommand)">
+            <summary>
+            Create new Employee
+            </summary>
+            <remarks>
+            This API Creates a new Employee in the system
+            </remarks>
+            <returns>nil</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.EmployeeController.Update(EmployeeLeave.Application.Features.Employees.Commands.UpdateEmployee.UpdateEmployeeCommand)">
+            <summary>
+            Updates details of an employee 
+            </summary>
+            <remarks>
+            This API Updates details of an employee based on provided input
+            </remarks>
+            <returns>boolean</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.EmployeeController.Delete(System.Int32)">
+            <summary>
+            Delete a employee by id
+            </summary>
+            <remarks>
+            This API deletes an employee from system using employee id.
+            </remarks>
+            <returns>boolean</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.LeaveController.GetById(System.Int32)">
+            <summary>
+            Get leave by Id
+            </summary>
+            <remarks>
+            This API returns an Leave based on Id.
+            </remarks>
+            <returns>Leave DTO</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.LeaveController.GetByEmployee(System.Int32)">
+            <summary>
+            Get Leave by Employee
+            </summary>
+            <remarks>
+            This API returns a leave based on employee 
+            </remarks>
+            <returns>Leave DTO</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.LeaveController.Apply(EmployeeLeave.Application.Features.Leaves.Commands.ApplyLeave.ApplyLeaveCommand)">
+            <summary>
+            Create new Leave
+            </summary>
+            <remarks>
+            This API Creates new Leave in the system
+            </remarks>
+            <returns>nil</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.LeaveController.Approve(EmployeeLeave.Application.Features.Leaves.Commands.ApproveLeave.ApproveLeaveCommand)">
+            <summary>
+            Approve Leave
+            </summary>
+            <remarks>
+            This API is used to approve employee leave
+            </remarks>
+            <returns>boolean</returns>
+        </member>
+        <member name="M:EmployeeLeave.API.Controllers.LeaveController.Reject(EmployeeLeave.Application.Features.Leaves.Commands.RejectLeave.RejectLeaveCommand)">
+            <summary>
+            Reject Leave
+            </summary>
+            <remarks>
+            This API is used to reject employee leave
+            </remarks>
+            <returns>boolean</returns>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

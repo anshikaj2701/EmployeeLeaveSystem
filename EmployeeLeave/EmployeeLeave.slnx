@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/API/">
+    <Project Path="EmployeeLeave.API/EmployeeLeave.API.csproj" Id="e4be38ae-b00c-4e23-be9a-2445e3527d6d" />
+  </Folder>
+  <Folder Name="/src/Core/">
+    <Project Path="../EmployeeLeaveSystem/EmployeeLeave.Application/EmployeeLeave.Application.csproj" />
+    <Project Path="../EmployeeLeaveSystem/EmployeeLeave.Domain/EmployeeLeave.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="EmployeeLeave.Infrastructure/EmployeeLeave.Infrastructure.csproj" Id="680faa5e-1164-40e5-88a9-9c1e3cc49118" />
+    <Project Path="EmployeeLeave.Persistence/EmployeeLeave.Persistence.csproj" Id="a2a6bbcf-6324-4583-bf5a-90e2f8f34922" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="EmployeeLeave.Tests/EmployeeLeave.Tests.csproj" Id="03d13309-d763-4b92-9873-4a6dbf9397d2" />
+  </Folder>
+</Solution>
